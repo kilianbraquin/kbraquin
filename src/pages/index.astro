@@ -1,12 +1,11 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Intro from '../components/Intro.astro';
-import ProjectSection from '../components/ProjectSection.astro';
-import ProjectCard from '../components/ProjectCard.astro';
-import styles from './index.module.css';
-import napolisIcon from '../assets/napolis.svg';
-import swiftTodoIcon from '../assets/swift-todo.svg';
 import kongregateIcon from '../assets/kongregate.svg';
+import swiftTodoIcon from '../assets/swift-todo.svg';
+import Intro from '../components/Intro.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import ProjectSection from '../components/ProjectSection.astro';
+import Layout from '../layouts/Layout.astro';
+import styles from './index.module.css';
 ---
 
 <Layout
@@ -16,7 +15,7 @@ import kongregateIcon from '../assets/kongregate.svg';
 	<Intro />
 	<main class:list={['container', styles.main]}>
 		<ProjectSection title="Websites & Apps">
-			<ProjectCard
+			<!-- <ProjectCard
 				href="https://napolis.fr"
 				icon={napolisIcon}
 				domain="napolis.fr"
@@ -25,7 +24,7 @@ import kongregateIcon from '../assets/kongregate.svg';
 				date="July 2026"
 			>
 				A static site showcasing a French pizzeria owned by a friend.
-			</ProjectCard>
+			</ProjectCard> -->
 			<ProjectCard
 				href="https://swift.kbraquin.com"
 				icon={swiftTodoIcon}
