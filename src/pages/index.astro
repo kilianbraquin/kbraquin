@@ -1,4 +1,5 @@
 ---
+import hoplaIcon from '../assets/hopla.svg';
 import kongregateIcon from '../assets/kongregate.svg';
 import swiftTodoIcon from '../assets/swift-todo.svg';
 import Intro from '../components/Intro.astro';
@@ -25,6 +26,20 @@ import styles from './index.module.css';
 			>
 				A static site showcasing a French pizzeria owned by a friend.
 			</ProjectCard> -->
+			<ProjectCard
+				href="https://github.com/kilianbraquin/hopla"
+				icon={hoplaIcon}
+				domain="github.com"
+				title="Hopla"
+				tags={[
+					{ label: 'React', url: 'https://react.dev/' },
+					{ label: 'Hono', url: 'https://hono.dev/' },
+					{ label: 'MCP', url: 'https://modelcontextprotocol.io/' },
+				]}
+				date="December 2026"
+			>
+				A task tracker for macOS that your coding agents keep up to date through an MCP server.
+			</ProjectCard>
 			<ProjectCard
 				href="https://swift.kbraquin.com"
 				icon={swiftTodoIcon}
